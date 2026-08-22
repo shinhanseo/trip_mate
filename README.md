@@ -1,10 +1,32 @@
-# TripMate
+<p align="center">
+  <img src="./frontend/assets/images/app_icon.png" width="120" alt="모행 앱 아이콘" />
+</p>
 
-> 제주에서 함께할 여행 친구를 찾는 동행 매칭 앱
+<h1 align="center">모행</h1>
 
-TripMate는 제주 여행 중 혼자 하기 아쉬운 일정이나 장소를 함께할 사람을 찾을 수 있는 모바일 앱입니다. 사용자는 제주 지역을 기준으로 동행 모임을 만들고, 원하는 조건의 모임에 참여하며, 실시간 채팅으로 여행 일정을 조율할 수 있습니다.
+<p align="center">
+  <strong>제주 여행자가 조건에 맞는 동행을 찾고 실시간으로 일정을 조율하는 커뮤니티 앱</strong>
+</p>
 
-앱 내 서비스명은 **모행**으로, "모여서 함께 떠나는 여행"이라는 의미를 담고 있습니다.
+<p align="center">
+  <a href="https://apps.apple.com/kr/app/id6771613106"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.hanseo.mohaeng"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+</p>
+
+---
+
+## Overview
+
+모행은 제주에서 혼자 하기 아쉬운 일정과 장소를 함께할 사람을 찾는 서비스입니다. 조건별 동행 탐색과 참여, 실시간 채팅을 연결하고 신고·차단·사용자 숨김 등 커뮤니티 운영에 필요한 안전 기능까지 구현했습니다.
+
+> **개인 프로젝트** · 기획, UI/UX 디자인, Flutter 앱, Node.js 백엔드, iOS·Android 심사와 배포 전 과정을 직접 담당했습니다.
 
 ## Demo
 https://github.com/user-attachments/assets/bb1aeca8-8cd2-4518-b96f-8d599a0d3ab7
@@ -271,5 +293,4 @@ FIREBASE_SERVICE_ACCOUNT_PATH=./firebase-service-account.json
 
 - iOS 배포 완료
 - Android 배포 완료
-
 
