@@ -28,6 +28,15 @@
 
 > **개인 프로젝트** · 기획, UI/UX 디자인, Flutter 앱, Node.js 백엔드, iOS·Android 심사와 배포 전 과정을 직접 담당했습니다.
 
+## Screens
+
+<p align="center">
+  <img src="./docs/screens/home.png" width="22%" alt="모행 홈 화면" />
+  <img src="./docs/screens/meeting-list.png" width="22%" alt="모행 동행 탐색 화면" />
+  <img src="./docs/screens/meeting-detail.png" width="22%" alt="모행 동행 상세 화면" />
+  <img src="./docs/screens/chat.png" width="22%" alt="모행 실시간 채팅 화면" />
+</p>
+
 ## Demo
 https://github.com/user-attachments/assets/bb1aeca8-8cd2-4518-b96f-8d599a0d3ab7
 
@@ -61,8 +70,16 @@ TripMate는 제주 여행자들이 필요한 순간에 안전하고 간편하게
 ### 실시간 채팅
 
 - 동행에 참여하면 해당 모임의 채팅방에서 대화를 나눌 수 있습니다.
-- Socket.IO를 사용해 실시간 메시지를 주고받습니다.
+- Socket.IO를 사용해 방 입장, 메시지 송수신과 읽음 상태를 실시간으로 동기화합니다.
+- 카카오톡처럼 보낸 메시지 옆에 아직 읽지 않은 참여자 수를 표시합니다.
 - 동행 참여, 나가기 등 주요 이벤트가 채팅방에 시스템 메시지로 표시됩니다.
+
+#### 메시지 읽음 처리
+
+- 참여자별 `lastReadMessageId`와 `lastReadAt`을 PostgreSQL에 저장해 마지막으로 확인한 지점을 관리합니다.
+- 서버는 `GREATEST` 연산으로 읽음 위치가 뒤로 돌아가지 않게 하고, 새로 읽은 메시지 구간만 `message_read` 이벤트로 전달합니다.
+- 클라이언트는 전달받은 구간에 포함되는 메시지의 `unreadCount`만 감소시켜 화면을 즉시 갱신합니다.
+- 채팅방 재입장 시에는 저장된 읽음 위치를 기준으로 메시지별 미읽음 인원과 채팅방 미읽음 수를 다시 계산합니다.
 
 ### 알림
 
@@ -223,7 +240,7 @@ TripMate
 
 - 여행지에서 빠르게 사용할 수 있도록 간결한 동행 생성 플로우를 구성했습니다.
 - 제주 지역 기반 서비스에 맞게 장소 검색과 지역 검증 로직을 구현했습니다.
-- 동행 참여 이후 바로 대화가 이어질 수 있도록 Socket.IO 기반 실시간 채팅을 연결했습니다.
+- Socket.IO 기반 실시간 채팅과 참여자별 마지막 읽은 메시지를 이용한 카카오톡 방식의 미읽음 인원 표시를 구현했습니다.
 - 앱 심사 기준을 고려해 EULA, 신고, 차단, 사용자 숨김 처리 등 안전 기능을 반영했습니다.
 - 액세스 토큰과 리프레시 토큰을 분리하고, 모바일 환경에서 안전하게 인증 상태를 유지하도록 구성했습니다.
 - 동행 수정, 참여, 나가기 같은 이벤트가 앱 알림과 푸시 알림으로 이어지도록 구현했습니다.
@@ -293,4 +310,3 @@ FIREBASE_SERVICE_ACCOUNT_PATH=./firebase-service-account.json
 
 - iOS 배포 완료
 - Android 배포 완료
-
