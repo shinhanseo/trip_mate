@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id6771613106"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.hanseo.mohaeng"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+  <a href="https://velog.io/@imkara/series/%EB%AA%A8%ED%96%89"><img src="https://img.shields.io/badge/Velog_Series-20C997?style=flat-square&logo=velog&logoColor=white" alt="모행 Velog Series" /></a>
 </p>
 
 <p align="center">
