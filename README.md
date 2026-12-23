@@ -1,12 +1,9 @@
 <p align="center">
-  <img src="./frontend/assets/images/app_icon.png" width="120" alt="모행 앱 아이콘" />
+  <img src="./docs/redesign/cover.png" width="100%" alt="모행 · 제주 지도에서 여행 동행을 찾고 채팅으로 일정을 조율하는 앱" />
 </p>
 
 <h1 align="center">모행</h1>
-
-<p align="center">
-  <strong>제주 여행자가 조건에 맞는 동행을 찾고 실시간으로 일정을 조율하는 커뮤니티 앱</strong>
-</p>
+<p align="center"><strong>제주 지도에서 여행 동행을 찾고 채팅으로 일정을 조율하는 앱</strong></p>
 
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id6771613106"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store" /></a>
@@ -23,13 +20,44 @@
 
 ---
 
-## Overview
-
-모행은 제주에서 혼자 하기 아쉬운 일정과 장소를 함께할 사람을 찾는 서비스입니다. 조건별 동행 탐색과 참여, 실시간 채팅을 연결하고 신고·차단·사용자 숨김 등 커뮤니티 운영에 필요한 안전 기능까지 구현했습니다.
-
 > **개인 프로젝트** · 기획, UI/UX 디자인, Flutter 앱, Node.js 백엔드, iOS·Android 심사와 배포 전 과정을 직접 담당했습니다.
 
-## Screens
+## 오늘 애월에서 커피 한잔할 사람?
+
+여행 중에 잠깐 시간이 비었다면 **지금 있는 지역에서 어떤 동행을 구하는지** 먼저 궁금해집니다. 모행의 첫 화면은 제주를 8개 지역으로 나누어 모집 중인 동행 수를 보여 줍니다.
+
+<p align="center">
+  <img src="./docs/redesign/island.png" width="32%" alt="제주 8개 지역별 동행 수" />
+  <img src="./docs/redesign/aewol.png" width="32%" alt="카페를 선택한 뒤 애월로 좁힌 지도" />
+  <img src="./docs/redesign/list.png" width="32%" alt="장소와 시간, 모집 조건을 담은 목록" />
+</p>
+
+### 지도에서 고른 조건이 목록까지 이어집니다
+
+1. **어디서** · 지도 위 숫자로 동행이 많은 지역을 살펴봅니다.
+2. **무엇을** · 카페를 선택하면 컵에 담긴 귤 아이콘과 함께 지역별 카페 동행 수가 표시됩니다. 애월을 누르면 지도 아래 목록도 애월로 좁혀집니다.
+3. **누구와** · 시간, 장소, 현재 인원과 모집 조건을 비교합니다. 더 구체적인 조건은 목록의 필터에서 고릅니다.
+
+## 만날 곳을 정하고, 함께한 장소를 남기기
+
+<p align="center">
+  <img src="./docs/redesign/detail.png" width="32%" alt="한담 해안산책로 동행의 약속 장소와 참여 조건" />
+  <img src="./docs/redesign/chat.png" width="32%" alt="약속 정보가 고정된 채팅방" />
+  <img src="./docs/redesign/history.png" width="32%" alt="참여한 장소를 표시한 나의 동행 지도" />
+</p>
+
+상세 화면의 지도에서 약속 장소를 확인하고 동행에 참여합니다. 채팅방 상단에는 약속 정보를 고정해 대화가 길어져도 시간과 장소를 다시 찾을 수 있습니다. 마이페이지의 **나의 동행 지도**에는 참여했던 장소가 귤 핀으로 남습니다.
+
+### 리디자인에서 바꾼 세 가지
+
+| 화면 | 이전에 불편했던 점 | 바꾼 방식 |
+| --- | --- | --- |
+| 홈 | 상단 이미지와 날씨가 지도를 보기 전에 공간을 차지했습니다. | 날씨는 한 줄로 줄이고 지역별 모집 현황을 위로 올렸습니다. |
+| 동행 목록 | 카드 테두리와 조건 태그에 색이 많아 시간과 장소가 묻혔습니다. | 카테고리마다 다른 귤 일러스트를 두고, 시간과 모집 인원을 같은 위치에 정렬했습니다. |
+| 장소 지도 | 기본 핀만으로는 어떤 활동인지 구분하기 어려웠습니다. | 상세, 전체 지도, 나의 동행 지도에서 같은 활동에 같은 귤 핀을 사용합니다. |
+
+<details>
+<summary>리디자인 전 화면 보기</summary>
 
 <p align="center">
   <img src="./docs/screens/home.png" width="22%" alt="모행 홈 화면" />
@@ -38,15 +66,17 @@
   <img src="./docs/screens/chat.png" width="22%" alt="모행 실시간 채팅 화면" />
 </p>
 
-## Demo
 https://github.com/user-attachments/assets/bb1aeca8-8cd2-4518-b96f-8d599a0d3ab7
 
+</details>
+
+> 미리보기와 기능 설명은 스토어에 제출한 앱 기준입니다. 현재 main에는 1.1.0의 Flutter 화면 변경이 아직 포함되지 않았습니다.
 
 ## Background
 
 제주 여행은 렌트, 맛집, 카페, 관광지 방문처럼 함께하면 더 편하고 즐거운 일정이 많습니다. 하지만 여행지에서 즉석으로 동행을 찾기는 쉽지 않고, 기존 커뮤니티는 장소, 시간, 인원, 성별, 나이대 같은 조건을 한눈에 확인하기 어렵습니다.
 
-TripMate는 제주 여행자들이 필요한 순간에 안전하고 간편하게 동행을 모집하고 참여할 수 있도록 만들었습니다.
+모행은 제주 여행자들이 필요한 순간에 안전하고 간편하게 동행을 모집하고 참여할 수 있도록 만들었습니다.
 
 ## Main Features
 
